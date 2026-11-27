@@ -1,0 +1,28 @@
+{
+  "name": "blyx-subscription-grace",
+  "displayName": "Subscription Grace for Blyx",
+  "publisher": "RahulChaube",
+  "version": "0.1.1",
+  "description": "Control renewal, grace-period expiration and reactivation by comparing absolute billing deadlines.",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Snippets"
+  ],
+  "icon": "icon.png",
+  "homepage": "https://nest.blyx-lang.space/packages/subscription_grace.html",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Rahulchaube1/blyx-subscription-grace.git"
+  },
+  "contributes": {
+    "snippets": [
+      {
+        "language": "blyx",
+        "path": "./snippets.json"
+      }
+    ]
+  }
+}

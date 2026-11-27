@@ -1,0 +1,27 @@
+{
+  "subscription_grace_start": {
+    "prefix": "subscription_grace_start",
+    "body": "subscription_grace_start()",
+    "description": "Subscription Grace \u00b7 Control renewal, grace-period expiration and reactivation by comparing absolute billing deadlines."
+  },
+  "subscription_grace_step": {
+    "prefix": "subscription_grace_step",
+    "body": "subscription_grace_step(${1:snapshot}, ${2:event}, ${3:value})",
+    "description": "Subscription Grace \u00b7 Control renewal, grace-period expiration and reactivation by comparing absolute billing deadlines."
+  },
+  "subscription_grace_command": {
+    "prefix": "subscription_grace_command",
+    "body": "subscription_grace_command(${1:snapshot})",
+    "description": "Subscription Grace \u00b7 Control renewal, grace-period expiration and reactivation by comparing absolute billing deadlines."
+  },
+  "subscription_grace_replay": {
+    "prefix": "subscription_grace_replay",
+    "body": "subscription_grace_replay(${1:events}, ${2:values})",
+    "description": "Subscription Grace \u00b7 Control renewal, grace-period expiration and reactivation by comparing absolute billing deadlines."
+  },
+  "Import subscription_grace": {
+    "prefix": "use_subscription_grace",
+    "body": "use vendor::subscription_grace::subscription_grace;",
+    "description": "Import the installed Subscription Grace module"
+  }
+}
