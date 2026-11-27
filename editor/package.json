@@ -2,7 +2,7 @@
   "name": "blyx-subscription-grace",
   "displayName": "Subscription Grace for Blyx",
   "publisher": "RahulChaube",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Control renewal, grace-period expiration and reactivation by comparing absolute billing deadlines.",
   "license": "MIT",
   "engines": {

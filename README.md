@@ -1,10 +1,12 @@
 # Subscription Grace
 
-![Package logo](vendor/subscription_grace/assets/logo.png)
+![Demoiselle crane](vendor/subscription_grace/assets/logo.png)
 
 Control renewal, grace-period expiration and reactivation by comparing absolute billing deadlines.
 
-Commerce and fulfillment · framework · 0.1.1
+Commerce and fulfillment · framework · 0.1.2
+
+Framework bird: Demoiselle crane.
 
 ## Drive the workflow
 
@@ -39,10 +41,10 @@ Run `blyxc native-run main.blyx` to reproduce `expected.txt`. Run `blyxc native-
 ## Try the published project
 
 ```sh
-nest demo subscription_grace@0.1.1
+nest demo subscription_grace@0.1.2
 blyxc native-run subscription_grace-demo/main.blyx
 ```
 
-Install with `nest add subscription_grace@0.1.1` and import `vendor::subscription_grace::subscription_grace`.
+Install with `nest add subscription_grace@0.1.2` and import `vendor::subscription_grace::subscription_grace`.
 
 Maintained by Rahul Chaube. [Blyx](https://www.blyx-lang.space) · [GitHub](https://github.com/Rahulchaube1) · [LinkedIn](https://www.linkedin.com/in/rahulchaube1) · [Sponsor](https://github.com/sponsors/Rahulchaube1)
